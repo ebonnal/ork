@@ -2,11 +2,7 @@
 
 [![Actions Status](https://github.com/bonnal-enzo/ork/workflows/test/badge.svg)](https://github.com/bonnal-enzo/ork/actions) [![Actions Status](https://github.com/bonnal-enzo/ork/workflows/PyPI/badge.svg)](https://github.com/bonnal-enzo/ork/actions)
 
-## Install
-
 `pip install ork`
-
-## Usage
 
 ```python
 >>> from ork import NameGenerator
@@ -19,13 +15,4 @@
 'Berek Wyrdfang'
 >>> ng.generate(faction="space wolves", lang="fr")
 'Leif Le Berserk'
-```
-
-## Dev
-
-```bash
-python -m venv .venv
-source ./.venv/bin/activate
-python -m pip install -r requirements.txt
-python -m unittest
 ```
